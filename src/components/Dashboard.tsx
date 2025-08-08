@@ -6,10 +6,7 @@ import Roadmap from './Roadmap';
 import DailyPlanner from './DailyPlanner';
 import { useUser } from '../contexts/UserContext';
 
-interface RoadmapItem {
-  week: number;
-  goal: string;
-}
+
 
 interface DailyPlanItem {
   day: string;
