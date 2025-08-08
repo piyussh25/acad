@@ -48,7 +48,7 @@ const WeekGoal: React.FC = () => {
       setDailyPlan(updatedDailyPlan);
 
       // Update backend
-      await fetch('http://localhost:3001/api/update-task-completion', {
+      await fetch('https://acadguruback.onrender.com/api/update-task-completion', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

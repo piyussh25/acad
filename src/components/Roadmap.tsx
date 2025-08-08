@@ -22,7 +22,7 @@ const Roadmap: React.FC<RoadmapProps> = ({ roadmap, setDailyPlan, examName }) =>
     const studyTime = 3; // Placeholder
     const preparedness = 50; // Placeholder
 
-    const response = await fetch('http://localhost:3001/api/generate-daily-plan', {
+    const response = await fetch('https://acadguruback.onrender.com/api/generate-daily-plan', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

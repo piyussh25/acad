@@ -13,7 +13,7 @@ const Login: React.FC = () => {
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
     try {
-      const response = await fetch('http://localhost:3001/api/login', {
+      const response = await fetch('https://acadguruback.onrender.com/api/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

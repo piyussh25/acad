@@ -28,7 +28,7 @@ const AdminDashboard: React.FC = () => {
 
   const fetchSubjects = async () => {
     try {
-      const response = await fetch('http://localhost:3001/api/subjects');
+      const response = await fetch('https://acadguruback.onrender.com/api/subjects');
       const data = await response.json();
       if (response.ok) {
         setSubjects(data.subjects);
@@ -65,7 +65,7 @@ const AdminDashboard: React.FC = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:3001/api/add-subject', {
+      const response = await fetch('https://acadguruback.onrender.com/api/add-subject', {
         method: 'POST',
         body: formData, // Use FormData for file uploads
       });

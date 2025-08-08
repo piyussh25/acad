@@ -29,7 +29,7 @@ const StudyPlanForm: React.FC<StudyPlanFormProps> = ({ setRoadmap }) => {
 
   const fetchSubjects = async () => {
     try {
-      const response = await fetch('http://localhost:3001/api/subjects');
+      const response = await fetch('https://acadguruback.onrender.com/api/subjects');
       const data = await response.json();
       if (response.ok) {
         setAvailableSubjects(data.subjects);
@@ -54,7 +54,7 @@ const StudyPlanForm: React.FC<StudyPlanFormProps> = ({ setRoadmap }) => {
     }
 
     // Generate Roadmap
-    const roadmapResponse = await fetch('http://localhost:3001/api/generate-roadmap', {
+    const roadmapResponse = await fetch('https://acadguruback.onrender.com/api/generate-roadmap', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -72,7 +72,7 @@ const StudyPlanForm: React.FC<StudyPlanFormProps> = ({ setRoadmap }) => {
     setRoadmap(roadmapData);
 
     // Save Study Plan to Backend
-    const savePlanResponse = await fetch('http://localhost:3001/api/save-study-plan', {
+    const savePlanResponse = await fetch('https://acadguruback.onrender.com/api/save-study-plan', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

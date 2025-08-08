@@ -1,5 +1,3 @@
-
-
 const fs = require('fs');
 const path = require('path');
 const pdfParse = require('pdf-parse');
@@ -192,8 +190,6 @@ app.post('/api/update-task-completion', (req, res) => {
         } else {
           res.status(404).json({ message: 'Day task not found' });
         }
-      } else {
-        res.status(404).json({ message: 'Week not found' });
       }
     } else {
       res.status(404).json({ message: 'Exam not found' });
