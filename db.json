@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "id": "user",
+      "password": "password",
+      "name": "piyush",
+      "branch": "CSDS",
+      "exams": [
+        {
+          "examName": "",
+          "examDate": "",
+          "subjects": "",
+          "weakAreas": "",
+          "studyTime": "",
+          "preparedness": 5,
+          "roadmap": [
+            {
+              "week": 1,
+              "goal": "Focus intensely on weak areas in [Weak Areas].  Complete at least 50% of the corresponding practice problems and review relevant concepts. Aim for 2 hours daily focused study on these weak areas, supplemented by 1 hour review of other topics.",
+              "dailyPlan": [],
+              "completed": false
+            },
+            {
+              "week": 2,
+              "goal": "Continue working on [Weak Areas], aiming for 80% completion of practice problems. Begin tackling [Subjects] that are not weak areas, allocating approximately 1 hour daily. Start reviewing key concepts and formulas for all subjects. Take one full-length practice test to assess progress.",
+              "dailyPlan": [],
+              "completed": false
+            },
+            {
+              "week": 3,
+              "goal": "Focus on consolidating understanding across all subjects. Dedicate 1.5 hours daily to solving practice problems from all areas, including those previously identified as weak. Review areas where you struggle on the practice test.  Take another full-length practice test focusing on time management and strategy.",
+              "dailyPlan": [],
+              "completed": false
+            },
+            {
+              "week": 4,
+              "goal": "Refine weak areas based on performance on practice tests. Focus on reviewing key concepts and formulas, aiming for near-total comprehension. Practice exam-style questions under timed conditions. Conduct a final review of all subjects. Take a third full-length practice test to simulate exam conditions.",
+              "dailyPlan": [],
+              "completed": false
+            }
+          ]
+        },
+        {
+          "examName": "midsem",
+          "examDate": "2025-09-10",
+          "subjects": "operating system",
+          "studyTime": "2",
+          "preparedness": 0,
+          "roadmap": [
+            {
+              "week": 1,
+              "goal": "Cover Chapters 1-3: Introduction, Operating-System Structures, Processes. Focus on understanding the fundamental concepts of operating systems, their types, architectures (e.g., microkernels, monolithic kernels), and process states and control.  Solve at least 10-15 exercises from the end-of-chapter questions related to these chapters.",
+              "dailyPlan": [],
+              "completed": false
+            },
+            {
+              "week": 2,
+              "goal": "Cover Chapters 4-6: Threads, CPU Scheduling, Process Synchronization.  Concentrate on multithreading models, scheduling algorithms (FCFS, SJF, Round Robin, Priority), and synchronization primitives (mutexes, semaphores, monitors). Solve problems related to scheduling algorithm calculations and synchronization issues. Aim for 15-20 solved exercises.",
+              "dailyPlan": [],
+              "completed": false
+            },
+            {
+              "week": 3,
+              "goal": "Cover Chapters 7-9: Deadlocks, Memory Management, Virtual Memory. Understand deadlock conditions, prevention, and avoidance. Master the concepts of paging, segmentation, and virtual memory management.  Solve problems related to page replacement algorithms (FIFO, Optimal, LRU). Aim for at least 15 solved exercises, focusing on more complex problems.",
+              "dailyPlan": [],
+              "completed": false
+            },
+            {
+              "week": 4,
+              "goal": "Review all previously covered chapters focusing on weak areas.  Solve past exam papers or practice problems to simulate exam conditions.  Prioritize chapters with higher weight in your syllabus.  Cover Chapters 10 & 11 (File Systems and I/O Systems) if time permits and if these topics are included in your syllabus.  Focus on understanding the overall design and key concepts, not necessarily every minute detail. ",
+              "dailyPlan": [],
+              "completed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
