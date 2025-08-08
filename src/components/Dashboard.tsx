@@ -17,7 +17,7 @@ interface DailyPlanItem {
 }
 
 const Dashboard: React.FC = () => {
-  const { userId, userExams } = useUser();
+  const { userExams } = useUser();
   const [selectedExam, setSelectedExam] = useState<any | null>(null);
   const [dailyPlan, setDailyPlan] = useState<DailyPlanItem[]>([]);
 
