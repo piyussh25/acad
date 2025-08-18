@@ -1,0 +1,9 @@
+Flask
+python-pptx
+yt-dlp
+Flask-Cors
+scikit-image
+opencv-python
+numpy
+comtypes
+gunicorn
